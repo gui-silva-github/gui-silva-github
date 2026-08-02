@@ -21,7 +21,9 @@
 
 ---
 
-<img align="right" width="400" src="https://github-readme-stats.vercel.app/api?username=gui-silva-github&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1b2a&title_color=4d94ff&icon_color=4d94ff&text_color=c9d1d9"/>
+<div align="center">
+  <img src="https://ghstats.dev/api/card?username=gui-silva-github" alt="GitHub Stats Card" />
+</div>
 
 ```ts
 const guilherme = {
@@ -32,18 +34,6 @@ const guilherme = {
   aberto_a: "Colaborações e Freelas",
 } as const;
 ```
-
----
-
-## ▸ Estatísticas
-
-<div align="center">
-
-<img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gui-silva-github&layout=compact&theme=github_dark&langs_count=12&cache_seconds=1800&exclude_repo=python-projects&hide_border=true&bg_color=0d1b2a&title_color=4d94ff&text_color=c9d1d9"/>
-<img height="200" src="https://streak-stats.demolab.com?user=gui-silva-github&theme=dark&hide_border=true&background=0d1b2a&ring=4d94ff&fire=4d94ff&currStreakLabel=4d94ff"/>
-
-</div>
-
 ---
 
 ## ▸ Tecnologias
