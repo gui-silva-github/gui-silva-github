@@ -25,15 +25,6 @@
   <img src="https://ghstats.dev/api/card?username=gui-silva-github" alt="GitHub Stats Card" />
 </div>
 
-```ts
-const guilherme = {
-  cargo_atual: "Desenvolvedor React + TypeScript",
-  metodologia: "Scrum",
-  cicd: "Azure DevOps",
-  foco: ["Frontend", "Backend"],
-  aberto_a: "Colaborações e Freelas",
-} as const;
-```
 ---
 
 ## ▸ Tecnologias
@@ -70,7 +61,9 @@ const guilherme = {
 
 </div>
 
-<br/>
+<br>
+
+[![Linguagens mais usadas](https://helio-github-stats.vercel.app/api/top-langs?username=gui-silva-github&layout=normal&stats_format=percentages&theme=dark&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&hide=jupyter+notebook&hide_title=true&langs_count=9)](https://nice-readme.vercel.app/top-langs)
 
 ### `Banco de Dados`
 
