@@ -37,7 +37,7 @@ public sealed class GuilhermeSilva : FullStackDeveloper
 
 - 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na **Fatec**
 - 🧱 Gosto de sistemas bem estruturados: **DDD**, **arquitetura hexagonal**, **mensageria assíncrona** e **multi-tenancy**
-- 🖥️ No frontend, trabalho com **React** e **Angular** e TypeScript no dia a dia
+- 🖥️ No frontend, trabalho com **React** e **Angular**, TypeScript no dia a dia
 - 🧪 Escrevo testes E2E com **Playwright** e documento o que aprendo no caminho
 - 📜 Meus certificados estão organizados em [certificados](https://github.com/gui-silva-github/certificados)
 
@@ -71,7 +71,6 @@ public sealed class GuilhermeSilva : FullStackDeveloper
 | 📊 **[DataSigma v2](https://github.com/gui-silva-github/dataSigmaV2)** | Plataforma interativa de estatística aplicada · [demo](https://data-sigma.netlify.app/) | React · TypeScript |
 | 🎵 **[Guitify](https://github.com/gui-silva-github/guitify)** | Streaming de música fullstack, inspirado em plataformas de streaming · [demo](https://guitify.onrender.com/) | MERN |
 | 🏫 **[Kepler SGE](https://github.com/gui-silva-github/kepler-sge)** | Sistema de gestão escolar, desenvolvido como TCC · [demo](https://gui-silva-github.github.io/kepler-sge/) | PHP · MySQL |
-| 📈 **[NgDashboard](https://github.com/gui-silva-github/ngdashboard)** | Dashboard em Angular · [demo](https://ngdashboardac.netlify.app/) | Angular · TypeScript |
 
 <details>
 <summary><b>📂 Mais projetos por área</b></summary>
